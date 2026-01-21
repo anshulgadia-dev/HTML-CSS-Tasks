@@ -1,0 +1,44 @@
+<!Doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div class="container h-full w-[100vw]">
+        <nav class="h-[10vh] w-[100vw] bg-[#191e3b] flex flex-row justify-between items-center px-[5vw] text-white">
+            <h2 class="text-3xl">Hotels.com</h2>
+            <ul class="hidden md:flex flex-row gap-10">
+                <li>INR</li>
+                <li>List our property</li>
+                <li>Support</li>
+                <li>Trups</li>
+                <li>Sign in</li>
+            </ul>
+            <div class="block md:hidden">
+                <img class="w-8 text-white" src="https://img.icons8.com/?size=100&id=3096&format=png&color=FFFFFF"/>
+            </div>
+        </nav>
+
+        <main class="w-[100vw] relative flex justify-center items-center">
+            <div class="w-full h-full relative hidden md:block">
+                <img class="w-full h-[60vh] object-cover" src="https://forever.travel-assets.com/flex/flexmanager/images/2025/08/21/PD2_HCOM_hero_cr2.avif?impolicy=fcrop&w=1920&h=400&q=medium&quot"/>
+            </div>
+
+            <div class="bg-white mt-12 md:mt-0 rounded-3xl w-2/3 h-[25vh] block md:absolute md:top-1/2 md:left-1/2 md:transform md:-translate-x-1/2 md:-translate-y-1/2 flex flex-col justify-center items-center">
+                <div class="flex flex-col md:flex-row gap-5">
+                    <input class="border border-black py-2 px-2 rounded-lg" placeholder="Where to?" type="text"/>
+                    <input class="border border-black py-2 px-2 rounded-lg" placeholder="Dates" type="date" />
+                    <input class="border-[0.5px] border-black py-2 px-2 rounded-lg" type="number" min="1" placeholder="Travellers"/>
+                    <button class="border-[0.5px] border-black py-2 px-6 text-white bg-[#191e3b] rounded-full">Search</button>
+                </div>
+                <div class="self-start ml-8 flex flex-row gap-2 mt-2">
+                    <input type="checkbox"/>
+                    <p>I'm travelling for business</p>
+                </div>
+            </div>
+        </main>
+    </div>
+  </body>
+</html>
