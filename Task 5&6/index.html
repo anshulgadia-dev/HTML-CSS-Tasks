@@ -4,16 +4,38 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        body{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            overflow-x: hidden;
+        }
+
+        .footer-items{
+            font-size: small;
+            color: blue;
+            font-weight: 400;
+            margin-top: 10px;
+        }
+        .footer-items:hover{
+            cursor: pointer;
+        }
+        .footer-head-item{
+            font-weight: 900;
+            font-size: large;
+        }
+    </style>  
   </head>
   <body>
     <div class="container h-full w-[100vw]">
         <nav class="h-[10vh] w-[100vw] bg-[#191e3b] flex flex-row justify-between items-center px-[5vw] text-white">
             <h2 class="text-3xl">Hotels.com</h2>
             <ul class="hidden md:flex flex-row gap-10">
-                <li>INR</li>
+                <li>INR  🇮🇳</li>
                 <li>List our property</li>
                 <li>Support</li>
-                <li>Trups</li>
+                <li>Trips</li>
                 <li>Sign in</li>
             </ul>
             <div class="block md:hidden">
@@ -39,6 +61,261 @@
                 </div>
             </div>
         </main>
+
+        <div class="w-[100vw] flex justify-center items-center py-12 bg-[#f8f3e7] mt-10 md:mt-0">
+            <div class="w-[85%]">
+                <h2 class="text-3xl mb-5">Here's where you left off</h2>
+                <p class="text-2xl mb-3">Your recent searches</p>
+                <div class="bg-white rounded-2xl pl-4 pr-28 py-4 w-fit border border-black/10 hover:scale-105 duration-200 hover:cursor-pointer">
+                    <p class="text-[16px] font-semibold">Stays in Udaipur</p>
+                    <p class="text-[14px]">Thu, 5 Feb - Fri, 6 Feb</p>
+                    <p class="text-[12px] text-blue-600">2 travellers, 1 room</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-[100vw] h-full md:h-[50vh] flex justify-center items-center px-6">
+
+            <div class="w-full md:w-[85%] h-full md:h-[75%] bg-white md:bg-[#c51636] flex flex-col md:flex-row rounded-3xl overflow-hidden">
+
+                <!-- card 1 -->
+                <div  class="flex flex-row justify-between mt-12 md:mt-0 w-full md:w-[50%] bg-[#e61e43] rounded-t-3xl md:rounded-r-3xl">
+                    <div class="overflow-hidden p-6">
+                        <p class="text-3xl text-white">Travel adds up</p>
+                        <p class="pt-6 text-white">Stay 10 nights, get a reward night to use however you like.</p>
+                    </div>
+                    <div class="overflow-hidden self-end">
+                        <img class="w-[80%]" src="https://forever.travel-assets.com/flex/flexmanager/images/2025/11/25/bellboy-nov-25.png"/>
+                    </div>
+
+                </div>
+
+                <!-- card2 -->
+                <div class="w-full md:w-[25%] h-full p-6 bg-[#c51636]">
+                    <p class="text-3xl text-white">Stays that deliver</p>
+                    <p class="pt-6 text-white">Traveller-favourite VIP Access stays come with high ratings and perks for our top-tier members.</p>
+                </div>
+                 
+                <div class="hidden md:block w-[1px] h-[75%] bg-white/40 self-center"></div>
+                 
+                 <!-- card3 -->
+                <div class="w-full md:w-[25%] h-full p-6 bg-[#c51636]">
+                    <p class="text-3xl text-white">Plans change.<br/> We get it.</p>
+                    <p class="pt-6 text-white">TFlexible booking options so you can adjust or cancel easily.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-[100vw] min-h-[100vh] flex justify-center items-start pt-10">
+            <div class="w-[85%] pb-3">
+                <h1 class="text-3xl mb-5">Your style. These stays. A perfect match.</h1>
+                <p class="text-sm pb-3 border-b border-b-black/20 mb-8">Average prices based on current calendar month</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3">
+                    <!-- card1 -->
+                     <div class="w-full md:w-[25vw] hover:scale-105 duration-200 hover:shadow-lg cursor-pointer border p-4 rounded-2xl border-black/20 mb-8">
+                        <img class="rounded-2xl" src="https://images.trvl-media.com/place/6050062/7cf4085b-f2af-47f2-9c41-bd33939abd1d.jpg?impolicy=fcrop&w=600&h=450&p=1&q=high"/>
+                        <h2 class="text-xl mt-2">Mumbai</h2>
+                        <p class="text-md">Maharashtra, India</p>
+                        <p class="text-2xl mt-2">₹6,202</p>
+                        <p class="text-sm">avg per night</p>
+                    </div>
+
+                    <!-- card 2 -->
+                     <div class="w-full md:w-[25vw] hover:scale-105 duration-200 hover:shadow-lg cursor-pointer border p-4 rounded-2xl border-black/20 mb-8">
+                        <img class="rounded-2xl" src="https://images.trvl-media.com/place/3610/3cc17b2d-ce3a-47fe-8ed8-27b99651c1b0.jpg?impolicy=fcrop&w=600&h=450&p=1&q=high"/>
+                        <h2 class="text-xl mt-2">Udaipur</h2>
+                        <p class="text-md">Rajasthan, India</p>
+                        <p class="text-2xl mt-2">₹5,262</p>
+                        <p class="text-sm">avg per night</p>
+                    </div>
+
+                    <!-- card 3 -->
+                     <div class="w-full md:w-[25vw] hover:scale-105 duration-200 hover:shadow-lg cursor-pointer border p-4 rounded-2xl border-black/20 mb-8">
+                        <img class="rounded-2xl" src="https://images.trvl-media.com/lodging/109000000/108740000/108732000/108731977/8673eb8d.jpg?impolicy=fcrop&w=600&h=400&p=1&q=high"/>
+                        <h2 class="text-xl mt-2">Jaipur</h2>
+                        <p class="text-md">Rajasthan, India</p>
+                        <p class="text-2xl mt-2">₹7,502</p>
+                        <p class="text-sm">avg per night</p>
+                    </div>
+
+
+                    <!-- card 4 -->
+                     <div class="w-full md:w-[25vw] hover:scale-105 duration-200 hover:shadow-lg cursor-pointer border p-4 rounded-2xl border-black/20 mb-8">
+                        <img class="rounded-2xl" src="https://images.trvl-media.com/lodging/102000000/101240000/101236900/101236850/w4000h2682x0y159-80db1384.jpg?impolicy=fcrop&w=600&h=400&p=1&q=high"/>
+                        <h2 class="text-xl mt-2">Gurgaon</h2>
+                        <p class="text-md">Haryana, India</p>
+                        <p class="text-2xl mt-2">₹10,542</p>
+                        <p class="text-sm">avg per night</p>
+                    </div>
+
+
+                    <!-- card 5 -->
+                     <div class="w-full md:w-[25vw] hover:scale-105 duration-200 hover:shadow-lg cursor-pointer border p-4 rounded-2xl border-black/20 mb-8">
+                        <img class="rounded-2xl" src="https://images.trvl-media.com/lodging/101000000/100970000/100965600/100965515/acd46cca.jpg?impolicy=fcrop&w=600&h=400&p=1&q=high"/>
+                        <h2 class="text-xl mt-2">Bhopal</h2>
+                        <p class="text-md">Madhya Pradesh, India</p>
+                        <p class="text-2xl mt-2">₹4,446</p>
+                        <p class="text-sm">avg per night</p>
+                    </div>
+
+
+                </div>
+
+                <div class="pt-10">
+                    <h2 class="text-4xl text-center">Our Hotel Partners</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 justify-center items-center place-items-center pt-10">
+                        <div class="w-[200px] overflow-hidden hover:scale-105 duration-200 flex justify-center items-center hover:cursor-pointer">
+                            <img class="w-fit object-cover" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/ITC_Hotels_logo.svg/960px-ITC_Hotels_logo.svg.png"/>
+                        </div>
+                        <div class="w-[200px] overflow-hidden hover:scale-105 duration-200 flex justify-center items-center hover:cursor-pointer">
+                            <img src="https://www.prologicfirst.com/wp-content/uploads/2024/10/oberoi-hotel-and-resort.png"/>
+                        </div>
+
+                        <div class="w-[200px] overflow-hidden hover:scale-105 duration-200 flex justify-center items-center hover:cursor-pointer">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/9/9f/Hotel_Indigo_Logo_Artwork.png"/>
+                        </div>
+                        <div class="w-[200px] overflow-hidden hover:scale-105 duration-200 flex justify-center items-center hover:cursor-pointer">
+                            <img src="https://logos-world.net/wp-content/uploads/2020/11/Marriott-International-Logo-1993-2016.png"/>
+                        </div>
+
+                        <div class="w-[200px] overflow-hidden hover:scale-105 duration-200 flex justify-center items-center hover:cursor-pointer">
+                            <img src="https://www.parkplazacardiff.com/images/park-plaza-logo.png"/>
+                        </div>
+                                                
+                        <div class="w-[200px] overflow-hidden hover:scale-105 duration-200 flex justify-center items-center hover:cursor-pointer">
+                            <img src="https://1000logos.net/wp-content/uploads/2019/11/Hyatt-Logo.png"/>
+                        </div>
+
+                        <div class="w-[200px] overflow-hidden hover:scale-105 duration-200 flex justify-center items-center hover:cursor-pointer">
+                            <img src="https://iconape.com/wp-content/files/ys/266385/png/266385.png"/>
+                        </div>
+                        
+                        <div class="w-[200px] overflow-hidden hover:scale-105 duration-200 flex justify-center items-center hover:cursor-pointer">
+                            <img src="https://www.fortunehotels.in/images/logo.png"/>
+                        </div>
+
+                        <div class="w-[200px] overflow-hidden hover:scale-105 duration-200 flex justify-center items-center hover:cursor-pointer">
+                            <img src="https://download.logo.wine/logo/Hilton_Portland_Hotel/Hilton_Portland_Hotel-Logo.wine.png"/>
+                        </div>
+
+
+                        
+
+                    </div>
+                </div>
+
+
+                <div class="mt-12">
+                    <p class="mb-8 font-bold">Explore more hotels</p>
+                    <div class="flex flex-col md:flex-row justify-between items-center h-full md:h-[40vh] border border-black/20 rounded-3xl overflow-hidden pb-10 md:pb-0">
+                        <img class="h-full object-cover" src="https://a.travel-assets.com/mad-service/footer/bnaBanners/HCOM_POOL_Stocksy_300dpi.jpg"/>
+                        <div class="p-4 md:p-0">
+                            <h2 class="text-xl md:text-3xl">With the Hotels.com app, you can:</h2>
+                            <ul class="mt-1 md:mt-5">
+                                <li>- Save on select hotels</li>
+                                <li>- Earn one reward night* for every 10 nights you stay</li>
+                                <li>- Search, book, and save on the go</li>
+                            </ul>
+                            <p class="mt-3 md:mt-12 text-sm md:text-md font-semibold">Scan the QR code with your device camera and download our app</p>
+                            <a class="underline text-blue-700 text-sm md:text-md">*See Hotels.com Rewards terms & conditions</a>
+                        </div>
+                        <img class="w-32 h-32 md:mr-20" src="https://www.avasam.com/wp-content/uploads/2019/10/qr-sample.png"/>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+        <div class="w-[100vw] flex justify-center items-center py-12">
+            <div class="md:w-[85%] w-full p-8">
+                <h2 class="text-3xl mb-5">Popular Destinations</h2>
+                <div class="flex flex-col gap-2 md:gap-0 md:flex-row">
+                    <div class="w-full md:w-[33%] relative">
+                        <img class="hover:scale-105 duration-200 hover:z-10" src="https://images.pexels.com/photos/29018566/pexels-photo-29018566.png"/>
+                        <p class="absolute bottom-4 left-4 bg-[#191e3b] text-white font-bold px-8 py-2 rounded-2xl">Udaipur</p>
+                    </div>
+
+                    <div class="w-full md:w-[33%] relative">
+                        <img class="hover:scale-105 duration-200 hover:z-10" src="https://images.pexels.com/photos/19278092/pexels-photo-19278092.jpeg"/>
+                        <p class="absolute bottom-4 left-4 bg-[#191e3b] text-white font-bold px-8 py-2 rounded-2xl">Kashmir</p>
+                    </div>
+
+                    <div class="w-full md:w-[33%] relative">
+                        <img class="hover:scale-105 duration-200 hover:z-10" src="https://images.pexels.com/photos/14768154/pexels-photo-14768154.jpeg"/>
+                        <p class="absolute bottom-4 left-4 bg-[#191e3b] text-white font-bold px-8 py-2 rounded-2xl">Himachal Pradesh</p>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+
+
+
+
+        <footer class="w-[100vw] h-full bg-[#f8f3e7] rounded-t-[3rem] overflow-hidden pb-10">
+            <div class="w-[85%] mx-auto mt-12">
+                <h2 class="text-3xl text-[#191e3b]">Hotels.com</h2>
+                <div class="flex flex-col gap-10 md:gap-0 md:flex-row justify-between mt-12 mb-4 border-b border-b-black/20 pb-10">
+                    <div>
+                        <p class="footer-head-item">Top destinations</p>
+                        <p class="footer-items">Hotels in India</p>
+                        <p class="footer-items">Hotels in United Kingdom</p>
+                        <p class="footer-items">Hotels in Dubai</p>
+                        <p class="footer-items">Hotels in China</p>
+                        <p class="footer-items">Hotels in Singapore</p>
+                        <p class="footer-items">Hotels in Maldives</p>
+                        <p class="footer-items">Hotels in France</p>
+                        <p class="footer-items">Hotels in Malaysia</p>
+                    </div>
+
+                    <div>
+                        <p class="footer-head-item">Support & FAQs</p>
+                        <p class="footer-items">Your Bookings</p>
+                        <p class="footer-items">FAQs</p>
+                        <p class="footer-items">Contact us</p>
+                        <p class="footer-items">Review a property</p>
+                    </div>
+
+
+                    <div>
+                        <p class="footer-head-item">For suppliers, affiliates and the media</p>
+                        <p class="footer-items">Affiliate with us</p>
+                        <p class="footer-items">Newsroom</p>
+                        <p class="footer-items">Expedia Partner Solutions</p>
+                        <p class="footer-items">Promote with us</p>
+                        <p class="footer-items">Travel Agents</p>
+                    </div>
+
+
+                    <div>
+                        <p class="footer-head-item">Policies</p>
+                        <p class="footer-items">Terms & Conditions</p>
+                        <p class="footer-items">Privacy</p>
+                        <p class="footer-items">Cookies</p>
+                        <p class="footer-items">Content guidelines and reporting content</p>
+                    </div>
+
+                    <div>
+                        <p class="footer-head-item">Other information</p>
+                        <p class="footer-items">About us</p>
+                        <p class="footer-items">Careers</p>
+                        <p class="footer-items">Travel Guieds</p>
+                    </div>
+
+
+                </div>
+
+
+                <p class="text-start md:text-center text-[12px] mb-1">* Some hotels require you to cancel more than 24 hours before check-in. Details on site.</p>
+                <p class="text-start md:text-center text-[12px] mb-1">© 2026 Hotels.com is an Expedia Group company. All rights reserved.</p>
+                <p class="text-start md:text-center text-[12px]">Hotels.com and the Hotels.com logo are trademarks or registered trademarks of Hotels.com, LP in the United States and/or other countries. All other trademarks are the property of their respective owners.</p>
+            </div>
+        </footer>
+
     </div>
+
+
   </body>
 </html>
